@@ -5,6 +5,7 @@ Deadline 1:
  - Remote Login, means both front and backend.
  - Pipeline
  - Meet At the end of the week. Summary of the week for the report
+ - README.md for intro to database
 
 # Week 47
  - UI Minizinc (Local) - Input to the terminal, not uploading files.
