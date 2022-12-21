@@ -17,7 +17,7 @@
 
 # Administrator
 - As an administrator, I want to monitor and log the platform using a dashboard, so that I can easily get an overview of the platform.
-- As an administrator, I want to kill all solver executions started by a user, so that I can INSERT REASON.
+- As an administrator, I want to kill all solver executions started by a user, so that I can stop bad actors from exploiting the system.
 - As an administrator, I want to set resources quota for users, so that I can control the amount of resources used.
 - As an administrator, I want to delete a user and all its data, so that I can manage the users and their data.
 - As an administrator, I want to deploy the system and add new computing nodes in an easy way, so that I respond to demands easily.
